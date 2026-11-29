@@ -81,6 +81,9 @@ body {
 .badge-icon {
   width: 22px;
   height: 22px;
+  max-width: 22px;
+  max-height: 22px;
+  display: block;
   border-radius: 6px;
   flex-shrink: 0;
 }
