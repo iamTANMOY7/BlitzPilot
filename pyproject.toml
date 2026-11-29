@@ -26,3 +26,7 @@ dependencies = [
     "tavily-python==0.7.24",
     "uvicorn==0.48.0",
 ]
+
+[tool.fastapi]
+entrypoint = "app:app"
+
