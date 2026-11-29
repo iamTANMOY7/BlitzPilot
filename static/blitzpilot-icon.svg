@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="10" y1="10" x2="118" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111d33" />
+      <stop offset="55%" stop-color="#0b1526" />
+      <stop offset="100%" stop-color="#07111f" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="8" y1="8" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.4" />
+    </linearGradient>
+
+    <radialGradient id="glowCenter" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(68 62) rotate(45) scale(52)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#a855f7" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#07111f" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="leftWing" x1="28" y1="62" x2="98" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14b8a6" />
+      <stop offset="45%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#bae6fd" />
+    </linearGradient>
+
+    <linearGradient id="rightWing" x1="68" y1="90" x2="98" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="60%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#e9d5ff" />
+    </linearGradient>
+
+    <linearGradient id="blitzBolt" x1="28" y1="98" x2="98" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c084fc" />
+      <stop offset="35%" stop-color="#60a5fa" />
+      <stop offset="70%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <linearGradient id="innerFold" x1="55" y1="86" x2="94" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Squircle Base -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2.5" />
+  <rect x="10" y="10" width="108" height="108" rx="23" fill="none" stroke="rgba(148,163,184,0.14)" stroke-width="1.5" />
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#glowCenter)" />
+
+  <!-- Upper / Left Delta Wing -->
+  <path d="M31 58 L97 29 L52 67 L31 58 Z" fill="url(#leftWing)" />
+
+  <!-- Lightning ("Blitz") Spine + Tail -->
+  <path d="M97 29 L59 69 L65 73 L28 100 L44 76 L37 72 L52 67 L97 29 Z" fill="url(#blitzBolt)" />
+
+  <!-- Inner Fold Shadow -->
+  <path d="M97 29 L73 91 L59 69 L97 29 Z" fill="url(#innerFold)" />
+
+  <!-- Right / Lower Delta Wing -->
+  <path d="M97 29 L73 91 L82 67 L97 29 Z" fill="url(#rightWing)" />
+  <path d="M97 29 L73 91 L87 56 L97 29 Z" fill="url(#rightWing)" opacity="0.92" />
+
+  <!-- Crisp Spine Highlight -->
+  <path d="M97 29 L56 68 L60 70 L97 29 Z" fill="#e0f2fe" opacity="0.85" />
+</svg>
